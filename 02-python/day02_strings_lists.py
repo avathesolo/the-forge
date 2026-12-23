@@ -24,3 +24,24 @@ print("Languages:\nPython\nC\nJavaScript")
 print("Languages:\n\tPython\n\tC\n\tJavaScript") 
 message = "One of Python's strengths is its diverse community." 
 print(message)
+name= 'zero'
+print(name)
+print(name.title())
+print(name.upper())
+print(name.lower())
+famous_person = "Ada Lovelace"
+message = famous_person + ' once said, "Imagination is everything."'
+print(message)
+message = famous_person + '\nonce said, "Imagination is everything."'
+print(message)
+age = 23
+message = "Happy " + str(age) + "rd Birthday!"
+print(message)
+print(5 + 3)
+# Say hello to everyone.
+print("Hello Python people!")
+#python is cool
+import this 
+The Zen of Python, by Tim Peters 
+Beautiful is better than ugly. 
+
